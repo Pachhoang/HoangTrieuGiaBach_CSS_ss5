@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.form-container {
+  text-align: center;
+}
+
+.form-container h1 {
+  color: #1e90ff;
+}
+
+.form-container label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.form-container input,
+.form-container textarea {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid #1e90ff;
+  outline: none;
+}
+
+.form-container textarea {
+  height: 100px;
+}
+
+.form-container button {
+  margin-top: 20px;
+  background-color: #00bfff;
+  color: white;
+  cursor: pointer;
+}

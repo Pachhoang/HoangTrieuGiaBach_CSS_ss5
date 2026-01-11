@@ -1,0 +1,18 @@
+.body{
+    background-color: #f4f4f9;
+    padding-left: 10px;
+}
+.title{
+    color: #1e90ff;
+    text-align: center;
+    margin: 0px;
+    font-size: 50px;
+}
+.nd{
+    margin: 0px;
+    font-weight: 100;
+    font-size: 27px;
+}
+.bold{
+    font-weight: 700;
+}

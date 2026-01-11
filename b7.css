@@ -1,0 +1,20 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: rgb(191, 211, 238);
+    color: #1e90ff;
+}
+span h3{
+    font-style: italic;
+}
+span h1{
+    font-size: 40px;
+}
+span img{
+    height: 500px;
+    width: 750px;
+}
+
+
